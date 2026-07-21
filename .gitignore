@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.session
+*.session-journal
+file_id_cache.json
+cookies.txt

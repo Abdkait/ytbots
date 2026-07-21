@@ -1,0 +1,4 @@
+kurigram>=2.1
+TgCrypto
+yt-dlp
+python-dotenv
